@@ -1,78 +1,16 @@
 
-# 👋 Hi, I'm Aanish Bhavsar
+  # 💫 About Me:
+### Hi there, I'm Aanish Bhavsar 👋<br>**PG-Diploma Student @ C-DAC Mumbai | Aspiring Full-Stack Software Engineer (Remote / Hybrid)**<br><br>- 🔭 **Currently studying:** PG-Diploma in Advanced Computing at **C-DAC Mumbai**, building **Alumni Management System** and **Smart FIR System** as coursework & side projects<br>- 👯 **Open to collaborate on:** Full-stack web applications, backend REST APIs, and student/open-source DSA projects<br>- 🤝 **Looking for guidance on:** System design reviews, technical interviews, and entry-level SDE roles (remote / hybrid/On-Site )<br>- 🌱 **Actively sharpening:** Java (Spring Boot, Spring Security & JWT, JPA), MERN stack, .NET Core, C++, and Data Structures & Algorithms<br>- 💬 **Ask me about:** Spring REST layered architecture, SQL/NoSQL modeling, CRUD APIs, or coding under **Code with Aanish**<br>- ⚡ **Fun fact:** Outside coding, I anchor and host events—switching from debugging APIs to running a stage is second nature<br><br>---<br><br>### Tech Stack & Architecture Focus<br>| Layer | Tools & Frameworks |<br>| :--- | :--- |<br>| **Backend & APIs** | Java, Spring Boot, Spring Security (JWT), Spring Data JPA, Node.js, Express.js, ASP.NET Core MVC |<br>| **Frontend** | React, JavaScript, HTML5, CSS3 |<br>| **Databases** | MySQL, MongoDB, SQL Server LocalDB |<br>| **Languages & Core** | C++, C#, Core Java, LINQ, ADO.NET, Entity Framework Core, DSA |<br>| **Tooling** | Git, GitHub, Postman, IntelliJ IDEA, VS Code, Visual Studio, Eclipse |
 
-### 🚀 Data Analyst | Full Stack Developer | Java & .net Developer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=00D062&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;React+Developer;.Net+Develper;Always+Learning+New+Things"/>
-
-</div>
-
----
-
-## 💫 About Me
-
-- 🎓 Engineering Graduate
-- 📊 Data Analyst
-- 💻 Full Stack Developer
-- ⚛️ React & Next.js Developer
-- 🌱 Currently learning AI & Data Analytics
-- 🎥 Tech Content Creator
+# 💻 Tech Stack:
+![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Aanishbhavsar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Aanishbhavsar&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Aanishbhavsar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Aanishbhavsar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🛠 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=Java,javascript,typescript,react,nodejs,express,mongodb,tailwind,git,github,vscode,bootstrap,postman" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TushuMore&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TushuMore&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=TushuMore&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-
----
-
-
----
-
-## 🚀 Featured Projects
-
-- 🛒 E-Commerce Website
-
----
-
-## 🌐 Connect
-
-<p align="center">
-<a href="https://github.com/Aanishbhavsar"><img src="https://skillicons.dev/icons?i=github"/></a>
-&nbsp;
-<a href="https://linkedin.com/in/aanish-bhavsar8311"><img src="https://skillicons.dev/icons?i=linkedin"/></a>
-&nbsp;
-<a href="mailto:aanishbhavsar8311@gmail.com"><img src="https://skillicons.dev/icons?i=gmail"/></a>
-</p>
-
----
-
-<div align="center">
-
-### ⭐ Code • Analyze • Build • Repeat ⭐
-
-</div>
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
